@@ -14,6 +14,14 @@ Answer as best you can. "I think my great-grandfather came from Yorkshire" is a 
 
 If your assistant can't open that link, give it the plain-text version: https://raw.githubusercontent.com/kwilsonAYPA/genealogy-helper/main/SKILL.md. You can also download this project and attach the files to your conversation.
 
+## Getting started, step by step
+
+1. **Make a free FamilySearch account.** Go to [familysearch.org](https://www.familysearch.org), click **Create Account** at the top right, fill in the form, and click the link in the confirmation email.
+2. **Sign in to FamilySearch** in your own web browser. Click **Family Tree**, then **Tree**, and make sure you see yourself and your parents. If not, add yourself, your parents and grandparents. Living people stay private.
+3. **Open your AI assistant** (Grok, Claude, ChatGPT or another) and paste the starter line from above.
+4. **Follow its steps.** If your assistant can use a browser, it will ask you to sign in yourself on its screen. It never needs your password in the chat. If it can't, it will send you links to open in your own browser, and you copy back what you see.
+5. **Answer its three questions** about your family. It begins with your parents and grandparents and works back, one generation at a time.
+
 ## What you get
 
 - **Careful research.** Your assistant checks the generations closest to you first, then works backward through American records and, when a branch crosses the ocean, European archives. It helps read old handwriting and old dates, and looks at siblings, neighbors, and witnesses when a line stops.
