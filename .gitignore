@@ -1,0 +1,18 @@
+# Each user's family research stays private and out of version control
+my-family/
+*.ged
+*.gedcom
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.mp3
+*.m4a
+*.ogg
+*.opus
+family_tree*.html
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

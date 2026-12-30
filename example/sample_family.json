@@ -1,0 +1,292 @@
+{
+  "title": "The Alderbrook & Lindholm Family (Invented Example)",
+  "subtitle": "Fictional American, English, and Swedish test tree — no real living people",
+  "places": [
+    {
+      "id": "sutton_ma",
+      "name": "Sutton, Worcester County, Massachusetts",
+      "lat": 42.15,
+      "lon": -71.76
+    },
+    {
+      "id": "salt_lake_ut",
+      "name": "Salt Lake City, Utah",
+      "lat": 40.76,
+      "lon": -111.89
+    },
+    {
+      "id": "york_eng",
+      "name": "York, Yorkshire, England",
+      "lat": 53.96,
+      "lon": -1.08
+    },
+    {
+      "id": "malmo_se",
+      "name": "Malmö, Skåne, Sweden",
+      "lat": 55.6,
+      "lon": 13
+    }
+  ],
+  "documents": [
+    {
+      "id": "ma-marriage-1848",
+      "title": "Sutton, MA Town Marriage Register, 1848",
+      "citation": "Sutton, Massachusetts, Town Vital Records, Vol. 3, p. 42, John Alderbrook and Mary Hale marriage, 14 October 1848; digital image, FamilySearch (fictional example).",
+      "image_read": true,
+      "people": [
+        "john_alderbrook",
+        "mary_hale",
+        "thomas_alderbrook"
+      ]
+    },
+    {
+      "id": "se-husforhor-1872",
+      "title": "Malmö St. Petri Clerical Survey (Husförhörslängd), 1870-1875",
+      "citation": "Malmö S:t Petri parish (Skåne, Sweden), Husförhörslängd AI:54 (1870-1875), p. 118, Anders Lindholm household; digital image, Riksarkivet (fictional example).",
+      "image_read": true,
+      "people": [
+        "anders_lindholm",
+        "anna_lindholm"
+      ]
+    },
+    {
+      "id": "living-note",
+      "title": "Private Living Relative Note (Test Only)",
+      "citation": "Fictional note citing living test subject to verify --share stripping.",
+      "image_read": false,
+      "people": [
+        "clara_living"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "clara_living",
+      "name": "Clara Alderbrook (Fictional Living)",
+      "sex": "F",
+      "living": true,
+      "birth": {
+        "year": 1945,
+        "date_text": "1945",
+        "place": "salt_lake_ut",
+        "text": "Should be stripped"
+      },
+      "father": "henry_alderbrook",
+      "father_link": {
+        "grade": "certain",
+        "why": "Immediate family (fictional test).",
+        "docs": []
+      }
+    },
+    {
+      "id": "henry_alderbrook",
+      "name": "Henry Alderbrook",
+      "sex": "M",
+      "birth": {
+        "year": 1892,
+        "date_text": "1892",
+        "place": "salt_lake_ut",
+        "text": "Born in Salt Lake City, Utah."
+      },
+      "death": {
+        "year": 1968,
+        "date_text": "1968",
+        "place": "salt_lake_ut",
+        "text": "Died in Salt Lake City, Utah."
+      },
+      "father": "arthur_alderbrook",
+      "mother": "anna_lindholm",
+      "father_link": {
+        "grade": "certain",
+        "why": "Family firsthand knowledge (fictional test).",
+        "docs": []
+      },
+      "mother_link": {
+        "grade": "certain",
+        "why": "Family firsthand knowledge (fictional test).",
+        "docs": []
+      }
+    },
+    {
+      "id": "arthur_alderbrook",
+      "name": "Arthur Alderbrook",
+      "sex": "M",
+      "fs_pid": "XXXX-001",
+      "birth": {
+        "year": 1852,
+        "date_text": "3 May 1852",
+        "place": "sutton_ma",
+        "text": "Born in Sutton, Massachusetts."
+      },
+      "death": {
+        "year": 1924,
+        "date_text": "11 Nov 1924",
+        "place": "salt_lake_ut",
+        "text": "Died in Salt Lake City, Utah."
+      },
+      "father": "john_alderbrook",
+      "mother": "mary_hale",
+      "spouses": [
+        "anna_lindholm"
+      ],
+      "summary": "Blacksmith who moved west from Massachusetts to Utah in 1881.",
+      "facts": [
+        {
+          "year": 1881,
+          "text": "Moved to Salt Lake City, Utah.",
+          "place": "salt_lake_ut"
+        }
+      ],
+      "father_link": {
+        "grade": "probable",
+        "why": "Listed in household on 1860 census; birth record not yet located.",
+        "docs": [],
+        "missing": "Sutton town birth register image for 1852."
+      },
+      "mother_link": {
+        "grade": "probable",
+        "why": "Listed with Mary Alderbrook in 1860 census.",
+        "docs": []
+      }
+    },
+    {
+      "id": "john_alderbrook",
+      "name": "John Alderbrook",
+      "sex": "M",
+      "fs_pid": "XXXX-002",
+      "birth": {
+        "year": 1823,
+        "date_text": "ca. 1823",
+        "place": "york_eng",
+        "text": "Born in Yorkshire, England."
+      },
+      "death": {
+        "year": 1891,
+        "date_text": "14 Feb 1891",
+        "place": "sutton_ma",
+        "text": "Died in Sutton, Massachusetts."
+      },
+      "father": "thomas_alderbrook",
+      "spouses": [
+        "mary_hale"
+      ],
+      "summary": "Immigrated from Yorkshire to Massachusetts before 1848.",
+      "father_link": {
+        "grade": "proven",
+        "why": "1848 Sutton town marriage register names father Thomas Alderbrook.",
+        "docs": [
+          "ma-marriage-1848"
+        ]
+      }
+    },
+    {
+      "id": "mary_hale",
+      "name": "Mary Hale",
+      "sex": "F",
+      "birth": {
+        "year": 1826,
+        "date_text": "1826",
+        "place": "sutton_ma",
+        "text": "Born in Sutton, Massachusetts."
+      },
+      "death": {
+        "year": 1899,
+        "date_text": "1899",
+        "place": "sutton_ma",
+        "text": "Died in Sutton, Massachusetts."
+      },
+      "spouses": [
+        "john_alderbrook"
+      ]
+    },
+    {
+      "id": "thomas_alderbrook",
+      "name": "Thomas Alderbrook",
+      "sex": "M",
+      "birth": {
+        "year": 1795,
+        "date_text": "ca. 1795",
+        "place": "york_eng",
+        "text": "Born in Yorkshire, England."
+      },
+      "death": {
+        "year": 1860,
+        "date_text": "before 1861",
+        "place": "york_eng",
+        "text": "Died in Yorkshire."
+      }
+    },
+    {
+      "id": "anna_lindholm",
+      "name": "Anna Lindholm",
+      "sex": "F",
+      "birth": {
+        "year": 1858,
+        "date_text": "19 Apr 1858",
+        "place": "malmo_se",
+        "text": "Born in Malmö, Sweden."
+      },
+      "death": {
+        "year": 1933,
+        "date_text": "8 Jan 1933",
+        "place": "salt_lake_ut",
+        "text": "Died in Salt Lake City, Utah."
+      },
+      "father": "anders_lindholm",
+      "spouses": [
+        "arthur_alderbrook"
+      ],
+      "summary": "Emigrated from Malmö, Sweden to Utah in 1879.",
+      "facts": [
+        {
+          "year": 1879,
+          "text": "Departed Malmö for America.",
+          "place": "malmo_se"
+        },
+        {
+          "year": 1880,
+          "text": "Settled in Salt Lake City.",
+          "place": "salt_lake_ut"
+        }
+      ],
+      "father_link": {
+        "grade": "proven",
+        "why": "Malmö St. Petri Husförhörslängd 1870-1875 lists Anna as daughter of Anders Lindholm.",
+        "docs": [
+          "se-husforhor-1872"
+        ]
+      }
+    },
+    {
+      "id": "anders_lindholm",
+      "name": "Anders Lindholm",
+      "sex": "M",
+      "birth": {
+        "year": 1830,
+        "date_text": "1830",
+        "place": "malmo_se",
+        "text": "Born in Skåne, Sweden."
+      },
+      "death": {
+        "year": 1898,
+        "date_text": "1898",
+        "place": "malmo_se",
+        "text": "Died in Malmö, Sweden."
+      }
+    }
+  ],
+  "book": [
+    {
+      "title": "Chapter 1: From Yorkshire and Skåne to Utah",
+      "paragraphs": [
+        "This fictional example family demonstrates how Genealogy Helper ties together American town records, English origins, and Swedish clerical surveys into one sourced narrative.",
+        "Every parent-child link carries an explicit proof grade, and living relatives are stripped before sharing."
+      ],
+      "sources": [
+        "ma-marriage-1848",
+        "se-husforhor-1872",
+        "living-note"
+      ]
+    }
+  ]
+}
